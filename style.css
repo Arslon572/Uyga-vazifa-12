@@ -1,0 +1,35 @@
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+margin: 20px;
+}
+
+
+@media (max-width: 1450px) {
+    .box {
+        background-color: green;
+    }
+}
+
+@media (max-width: 1000px) {
+    .box {
+        background-color: red;
+    }
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+@media (max-width: 800px) {
+    .box {
+        background-color: yellow;
+    }
+}
+@media (max-width: 500px) {
+    .box {
+        background-color: black;
+    }
+}
